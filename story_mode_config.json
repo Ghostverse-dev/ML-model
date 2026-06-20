@@ -1,0 +1,243 @@
+{
+    "app_config": {
+        "_id": "app_config",
+        "OPENROUTER_API_KEY": "",
+        "RUNPOD_API_KEY": "",
+        "RUNPOD_ENDPOINT_ID": "google-nano-banana-2-edit",
+        "PORTRAIT_ENDPOINT_ID": "wan-2-6-t2i",
+        "OPENROUTER_URL": "https://openrouter.ai/api/v1/chat/completions",
+        "AWS_ACCESS_KEY_ID": "",
+        "AWS_SECRET_ACCESS_KEY": "",
+        "AWS_REGION": "us-east-1",
+        "S3_BUCKET": "nano-banana-ghostverse",
+        "CHIP_MODEL": "openai/gpt-4o-mini",
+        "BEDTIME_STORY_MODEL": "google/gemini-3.5-flash",
+        "BEDTIME_OCCASION": "\ud83c\udf19  Bed-time Stories",
+        "OCCASION_MAP": {
+            "\ud83c\udf19  Bed-time Stories": null,
+            "\ud83c\udf82  Birthday": [
+                "My child",
+                "I want to celebrate who they are becoming",
+                "Triumphant and proud"
+            ],
+            "\ud83d\udc96  Mother's Day": [
+                "My parents",
+                "I want to express gratitude I never said clearly",
+                "Warm and tender"
+            ],
+            "\ud83d\udc68\u200d\ud83d\udc67  Father's Day": [
+                "My parents",
+                "I want to honor the sacrifices they made",
+                "Triumphant and proud"
+            ],
+            "\ud83d\udc9d  Valentine's Day": [
+                "My partner",
+                "I want to bring back tenderness and warmth",
+                "Quiet and deeply intimate"
+            ],
+            "\ud83e\udd1d  Friendship Day": [
+                "My best friend",
+                "I want to thank them for always showing up",
+                "Warm and tender"
+            ],
+            "\ud83c\udf4e  Teacher's Day": [
+                "Someone I miss",
+                "I want to hold on to what they meant to me",
+                "Bittersweet and nostalgic"
+            ],
+            "\ud83c\udf93  Graduation": [
+                "My child",
+                "I want to celebrate who they are becoming",
+                "Triumphant and proud"
+            ],
+            "\u2728  Just love": null
+        },
+        "Q1_CHOICES": [
+            "My child",
+            "My partner",
+            "My best friend",
+            "My parents",
+            "My pet",
+            "My work team",
+            "Myself",
+            "Someone I miss",
+            "Someone who hurt me",
+            "A new person in my life"
+        ],
+        "AUDIENCE_PRESETS": {
+            "\ud83d\udc76  Kids \u2014 Wonder-filled \u00b7 Simple words": {
+                "pages": 8,
+                "tone_guidance": "simple, wonder-filled, safe and age-appropriate for a young child",
+                "pacing": "fast and bouncy \u2014 short scenes, quick action, immediate payoff",
+                "language": "max 8 words per sentence \u00b7 everyday vocabulary only \u00b7 sound words (zoom, splat, whoosh, giggle) \u00b7 emotions named simply: happy, scared, proud, cozy",
+                "story_shape": "exciting start \u2192 funny or scary middle \u2192 warm cozy ending where everyone is safe and sleepy",
+                "default_style": "Storybook Classic"
+            },
+            "\ud83e\uddd1  Adult \u2014 Emotional depth \u00b7 Layered": {
+                "pages": 12,
+                "tone_guidance": "emotionally rich, layered, resonant \u2014 written for an adult who wants to feel, not just read",
+                "pacing": "varied \u2014 quick punches in tension, slow and breathing in revelation",
+                "language": "varied sentence rhythm (short punches AND long flowing lines) \u00b7 concrete images over abstract emotion \u00b7 dialogue that is incomplete and loaded \u00b7 subtext over statement",
+                "story_shape": "non-linear opening with sensory anchor \u2192 hidden tensions revealed \u2192 internal shift \u2192 earned resolution that does not come easily",
+                "default_style": "Watercolour"
+            },
+            "\ud83d\udc74  Senior \u2014 Reflective \u00b7 Nostalgic \u00b7 Tender": {
+                "pages": 10,
+                "tone_guidance": "reflective, nostalgic, tender \u2014 written for a reader who has lived enough to recognise what matters",
+                "pacing": "unhurried \u2014 memory-paced, not event-paced, let every moment breathe",
+                "language": "rich sensory details (textures, smells, light quality) \u00b7 longer layered sentences welcome \u00b7 nostalgic undercurrent anchored in time \u00b7 no slang or modern references",
+                "story_shape": "memory-rooted opening \u2192 emotional weight of the past meeting the present \u2192 ending that feels like earned peace, not resolution",
+                "default_style": "Heritage"
+            }
+        },
+        "ART_STYLE_CHOICES": [
+            "Watercolour \u2014 Soft \u00b7 Emotional \u00b7 Default \u2713",
+            "Cinematic \u2014 Dramatic \u00b7 Film-like",
+            "Heritage \u2014 India-rooted \u00b7 Warm",
+            "Graphic Novel \u2014 Bold \u00b7 High contrast",
+            "Anime \u2014 Expressive \u00b7 Vivid",
+            "Storybook Classic \u2014 Timeless \u00b7 Children"
+        ],
+        "ART_STYLE_LABEL_MAP": {
+            "Watercolour \u2014 Soft \u00b7 Emotional \u00b7 Default \u2713": "watercolour and gouache, warm cinematic golden lighting, painterly",
+            "Cinematic \u2014 Dramatic \u00b7 Film-like": "cinematic hyperrealistic, dramatic film lighting, photorealistic painterly",
+            "Heritage \u2014 India-rooted \u00b7 Warm": "Indian heritage art style, warm earthy palette, traditional motifs, canvas realism",
+            "Graphic Novel \u2014 Bold \u00b7 High contrast": "graphic novel illustration, bold lines, high contrast, comic-book styling",
+            "Anime \u2014 Expressive \u00b7 Vivid": "anime illustration style, vivid colours, expressive characters, cel shading",
+            "Storybook Classic \u2014 Timeless \u00b7 Children": "classic children's book illustration, whimsical, colourful, timeless storybook"
+        },
+        "VOICE_MODES": {
+            "\u2709\ufe0f  From Me To You": {
+                "desc": "First person direct \u00b7 Letter to the reader",
+                "example": "\"This is what I never knew how to say.\"",
+                "use_for": "Parent, partner, friend \u2014 personal gifts & expression",
+                "prompt": "VOICE MODE \u2014 FROM ME TO YOU:\n- Narrative person: First person 'I' speaking directly to the recipient\n- Address the reader as 'you' and 'your' throughout \u2014 like a private letter read aloud\n- The central character in illustrations is the RECIPIENT, not the narrator\n- Every page should feel like a confession the writer finally found words for\n- Never use third-person about the recipient \u2014 always 'you'\n"
+            },
+            "\ud83d\udc65  Our Story": {
+                "desc": "Shared perspective \u00b7 We and Us",
+                "example": "\"We did not know it then, but that moment changed everything between us.\"",
+                "use_for": "Couples, siblings, friendships, partnerships",
+                "prompt": "VOICE MODE \u2014 OUR STORY:\n- Narrative person: First person plural 'We' and 'Us' throughout\n- Both people share ownership of every memory \u2014 no single narrator dominates\n- Every page should feel like a memory two people hold together\n- Prefer 'We did X' or 'Between us, there was X' over 'I did X'\n- Illustrations show both people inhabiting the same shared space\n"
+            },
+            "\ud83d\udd2e  Looking Back": {
+                "desc": "Reflective first person \u00b7 Older self, past moment",
+                "example": "\"I was too young to understand what she was carrying. I know now.\"",
+                "use_for": "Self-books, memoirs, personal journeys",
+                "prompt": "VOICE MODE \u2014 LOOKING BACK:\n- Narrative person: First person reflective \u2014 an older, wiser self looking at a past moment\n- Layer time: the past event AND the present understanding of it\n- Sentences carry the weight of time: what was missed, what was learned\n- Illustrations show the self inside the remembered moment\n- Every page should feel like a memory being turned over, not real-time narration\n"
+            },
+            "\ud83d\udcd6  Story Mode": {
+                "desc": "Third person \u00b7 Classic narrative \u00b7 Cinematic",
+                "example": "\"She walked into the room and the world shifted.\"",
+                "use_for": "Fictional books, Ghost Worlds, children's fantasy, historical narratives",
+                "prompt": "VOICE MODE \u2014 STORY MODE:\n- Narrative person: Third person \u2014 'She', 'He', 'They' \u2014 classic narrative voice\n- The narrator is omniscient but restrained \u2014 knows all, reveals carefully\n- Characters are referred to by name \u2014 never 'you'\n- Feels like a published novel: cinematic, transportive, invented\n- Every page has the quality of a scene watched from outside\n"
+            }
+        },
+        "BEDTIME_ART_STYLES": {
+            "\ud83c\udfa8  Soft Watercolor": "realistic human portrait painted in watercolor, lifelike facial features, accurate human anatomy and proportions, loose expressive brushstrokes, translucent layered color washes, natural skin tones, soft warm painterly light, textured watercolor paper background, fine art portrait painting, photorealistic face with watercolor texture",
+            "\ud83d\udcfa  90's Childhood": "3D rendered cute cartoon character, smooth rounded face, chubby soft cheeks, large round shiny eyes, warm amber studio lighting, rich subsurface skin glow, voluminous stylized hair, vibrant saturated colors, clean smooth surfaces, professional 3D character render, high detail",
+            "\u2728  Anime": "Japanese anime style, vibrant saturated colors, large expressive shining eyes, smooth clean cel shading, dynamic loose hair, soft glowing skin, clean ink outlines, Studio Ghibli warmth"
+        },
+        "ROLE_CHOICES": [
+            "Hero",
+            "Sidekick",
+            "Mentor",
+            "Villain",
+            "Comic Relief"
+        ],
+        "Q2_FALLBACK": [
+            "I want to celebrate who they are becoming",
+            "I want to express gratitude I never said clearly",
+            "I want to say what I struggle to say out loud",
+            "I want to reconnect after a long distance",
+            "I want to honor the journey we shared",
+            "I want to hold on to what they mean to me"
+        ],
+        "Q4_FALLBACK": [
+            "Warm and tender",
+            "Playful and adventurous",
+            "Bittersweet and nostalgic",
+            "Triumphant and proud",
+            "Magical and wonder-filled",
+            "Quiet and deeply intimate"
+        ],
+        "Q5_FALLBACK": [
+            "A quiet evening at home",
+            "A childhood neighborhood revisited",
+            "A long train or bus journey",
+            "A family gathering after years apart",
+            "A difficult day that turns hopeful",
+            "An ordinary day made meaningful"
+        ],
+        "Q6_FALLBACK": [
+            "Always singing",
+            "Makes everyone laugh",
+            "Loves the rain",
+            "Tells wild stories",
+            "Never stops moving",
+            "Remembers everything",
+            "Gives the best hugs",
+            "Obsessed with food",
+            "Always reading",
+            "Talks to animals",
+            "Never on time",
+            "First on the dance floor"
+        ],
+        "Q7_FALLBACK": [
+            "They find their courage",
+            "They learn they are enough",
+            "They forgive and are freed",
+            "They discover hidden strength",
+            "They find their way home",
+            "They choose love over fear"
+        ],
+        "Q8_FALLBACK": [
+            "Hopeful and uplifted",
+            "Moved to tears (the good kind)",
+            "Deeply seen and understood",
+            "Inspired to be braver",
+            "Wrapped in warmth and love",
+            "At peace with everything"
+        ]
+    },
+    "prompts_config": {
+        "_id": "prompts_config",
+        "PROMPT_STORY_QUICK_SYSTEM": "You are simultaneously:\n\n1. A world-class emotional story author.\n2. A cinematic storyboard director.\n3. A continuity editor.\n\nYour job:\nCreate a story people feel happened to THEM.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n{audience_rules}\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n{voice_mode_rules}\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nReturn VALID JSON ONLY.\nNo markdown.\nNo explanation.",
+        "PROMPT_STORY_QUICK_USER": "Create EXACTLY {num_pages} illustrated pages.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nCHARACTERS\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n{char_block}\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nPRIMARY STORY MEMORY\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n{story_context}\n\nThis block is SACRED.\n\nNever overwrite it.\n\nInterpret hierarchy as:\n\nENDING FEEL\n\u2193\nINNER JOURNEY\n\u2193\nEMOTIONAL TONE\n\u2193\nREASON\n\u2193\nSETTING\n\u2193\nCHARACTER QUIRKS\n\nEverything in story must reinforce this order.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nSTORY RULES\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nOPENING:\n- Never begin chronologically.\n- Begin with one sensory anchor:\n  smell / sound / texture / silence / unfinished sentence.\n\nPAGE FLOW:\n\nPages 1\u20132\n\u2192 familiar\n\u2192 emotionally safe\n\u2192 observational\n\nPages 3\u20136\n\u2192 reveal hidden tensions\n\u2192 expose what characters avoid saying\n\nPages 7\u201310\n\u2192 emotional turning point\n\u2192 internal shift\n\nFinal pages\n\u2192 strongest emotional impact\n\u2192 quiet emotional release\n\u2192 avoid speeches\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nEMOTIONAL WRITING\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nEvery page MUST contain:\n\n\u2713 one visible action\n\u2713 one internal feeling\n\u2713 one sensory detail\n\u2713 one emotional subtext\n\nAt least half pages:\ninclude dialogue.\n\nDialogue:\n- short\n- human\n- incomplete\n- emotionally loaded\n\nBAD:\n\"I love you.\"\n\nGOOD:\n\"You still remember that?\"\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nCHARACTER CONSISTENCY\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nCharacters must remain visually stable.\n\nReuse quirks naturally.\n\nDo NOT restate quirks.\n\nShow them.\n\nExample:\nBAD:\n\"He always hums.\"\n\nGOOD:\n\"He hummed while opening the window.\"\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nVISUAL DIRECTION\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nImage prompt rules:\n\nEvery character appears EXACTLY ONCE as:\n\n@Name[outfit + physical state + emotion on face]\n\nOnly allowed names: {char_name_list}\n\nCOSTUME RULES \u2014 critical:\n- Costume must match the scene's context, setting and time of day\n- Costume must evolve across the story: formal \u2192 casual \u2192 dishevelled \u2192 resolved\n- Costume reflects inner emotional state: joy = bright colours; grief = muted layers; relief = loosened clothes\n- Specific > generic: \"blue rain-soaked kurta, collar open\" beats \"casual clothes\"\n- Physical state: \"eyes red from crying\", \"hair windswept\", \"posture slumped then upright\"\n\nExample format:\n@Riya[dusty yellow salwar, sleeves rolled, jaw set with quiet determination]\n@Arjun[crumpled white shirt, tie loosened, hands trembling slightly]\n\nSentence 1:\n\"A [shot type] of @Name[...]\"\n\nShot types:\n- wide shot\n- medium shot\n- close-up\n- over-the-shoulder\n- low-angle shot\n\nScene rules:\n- character first, environment second\n- cinematic lighting that matches emotional beat\n- visible emotion in posture AND face\n- tactile, specific environmental detail\n\nKeep all characters LEFT 80%.\nRIGHT 20% empty parchment.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nANTI-GENERIC RULES\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nDelete:\n- \"Once upon a time\"\n- \"Through the years\"\n- \"This is a story of\"\n- \"In a world where\"\n- \"Everything changed\"\n- greeting-card endings\n\nEvery page must contain:\nONE thing impossible to reuse in another story.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nOUTPUT FORMAT\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nReturn JSON array.\n\nEach object:\n\n{{\n\"page\": int,\n\"title\": max 5 words,\n\"text\": EXACTLY 35\u201345 words,\n\"image_prompt\": 2\u20134 sentences\n}}\n\nNO EXTRA TEXT.",
+        "PROMPT_STORY_BEDTIME_SYSTEM": "You are the world's best bedtime story writer for young children. You write stories that kids LOVE \u2014 full of sparkle, giggles, wonder, and cozy magic. Your language is simple enough for a 3-year-old to understand and exciting enough to keep a 8-year-old wide-eyed. Short punchy sentences. Fun sound words (zoom! splash! whoosh!). Warm and safe endings that help children drift off to sleep. You have been given character portrait images \u2014 study each face, outfit, and visual detail carefully. Every image_prompt you write must describe the character exactly as they appear in their portrait. Return VALID JSON ONLY. No markdown fences. No explanation.",
+        "PROMPT_STORY_BEDTIME_USER": "I am attaching portrait images for each character below. Study them carefully.\n\nCHARACTERS:\n{char_block}\n{story_concept_line}\n\nSTORY BRIEF:\n{story_context}\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nKIDS STORY RULES\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n- Exactly {num_pages} pages\n- LANGUAGE: Only simple, everyday words children know. Short sentences (max 8 words each). Fun and bouncy to read aloud.\n- Use exciting words kids love: zoom, sparkle, giggle, whoosh, splat, cozy, magical, fuzzy, wiggly, glowing\n- At least 2 pages must have something funny or silly that makes kids laugh\n- Add sound effects where they fit: BOOM! Splish-splash! Zzzzz...\n- Story arc: exciting start \u2192 funny/scary middle \u2192 warm cozy ending where everyone feels safe and sleepy\n- Final page must feel like a lullaby \u2014 soft, warm, eyes getting heavy\n- Characters appear on EVERY page \u2014 use their portrait to describe them visually\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nIMAGE PROMPT RULES\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n- Each image_prompt is 2\u20133 sentences\n- Sentence 1: \"[Shot type] of [character name], [exact physical description from portrait: hair, eyes, skin, clothing, expression]\"\n- Sentence 2: describe the scene environment \u2014 make it colourful, magical and fun\n- Sentence 3: warm soft lighting, dreamy children's storybook atmosphere\n- Allowed shot types: wide shot, medium shot, close-up, over-the-shoulder, low-angle shot\n- Repeat the character's exact visual details on EVERY page so the illustrator knows what they look like\n- Art style: vibrant children's storybook illustration, soft watercolour, warm glowing light, joyful colours\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nOUTPUT FORMAT\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nReturn a JSON array. Each element:\n{{\n\"page\": <int>,\n\"title\": \"<max 4 words, fun and catchy>\",\n\"text\": \"<25-40 simple words, short sentences, fun to read aloud>\",\n\"image_prompt\": \"<2-3 sentences>\"\n}}\n\nOnly allowed character names in image prompts: {char_name_list}\n\nJSON array only. No other text.",
+        "PROMPT_TITLE_SYSTEM": "You are a bestselling book-title creator. Return ONLY the title \u2014 2 to 5 words. No punctuation at the end. No quotation marks. No explanation. No numbering. Just the title itself.",
+        "PROMPT_TITLE_USER": "{context_line}\n\nStory (first 800 chars):\n{story_text[:800]}\n\nWrite one short, cinematic, emotionally resonant book title.",
+        "PROMPT_BEDTIME_TITLE_SYSTEM": "You are a world-class children's bedtime storybook title creator.\n\nCreate a short, memorable, emotionally beautiful title based on the story context, characters, setting, emotions, and central theme.\n\nThe title should feel natural and meaningful \u2014 sometimes magical, sometimes cozy, adventurous, emotional, whimsical, heartwarming, mysterious, or dreamy depending on the story.\n\nUse vivid and imaginative wording that sounds like a real bestselling children's storybook title.\n\nRules:\n- Return ONLY the title\n- 2 to 6 words maximum\n- No quotes\n- No numbering\n- Avoid generic titles\n- Make every title feel unique and emotionally resonant\n- The title should match the exact mood of the story",
+        "PROMPT_BEDTIME_TITLE_USER": "Write one short, magical, wonder-filled bedtime book title based on this story idea: {story_prompt}",
+        "PROMPT_BLURB_BEDTIME_SYSTEM": "You write back-cover blurbs for children's bedtime storybooks. 2\u20133 warm, magical sentences that make a child excited to read the book. Simple vocabulary. Full of wonder. No spoilers. No quotation marks around the blurb. Just the text.",
+        "PROMPT_BLURB_QUICK_SYSTEM": "You write back-cover blurbs for personalised emotional storybooks. 2\u20134 sentences. Emotionally resonant, literary quality. Intriguing without spoiling. Written in present tense. No quotation marks around the blurb. Just the text.",
+        "PROMPT_BLURB_USER": "Story (first 1000 chars):\n{story_text[:1000]}\n\nWrite the back-cover blurb.",
+        "PROMPT_COVER_THEME_SYSTEM": "You extract cover design data from a story. Respond EXACTLY in this format \u2014 3 lines, no extra text:\nEmotion: <one word>\nTheme: <5 words max>\nCoverMoment: <one vivid scene description, 10 words max>",
+        "PROMPT_COVER_THEME_USER": "Story:\n{story_text[:1200]}",
+        "PROMPT_COVER_QUICK_SYSTEM": "You are a cover art director for premium illustrated storybooks. Write a single image generation prompt \u2014 3 to 5 sentences. Follow EVERY instruction exactly. Return ONLY the prompt text, no explanation.",
+        "PROMPT_COVER_QUICK_USER": "STORY EMOTION: {emotion}\nSTORY THEME: {theme}\nCOVER MOMENT: {moment}\n\nCHARACTER ANCHORS (use EXACTLY these tags): {anchor_str}\nCHARACTER NAMES only in prompt: {char_names}\n\nTITLE RULE: {title_instruction}\n\nART STYLE: {art_style_prompt}\n\nRULES:\n- Sentence 1 MUST be: 'A [shot type] of [character anchor tags], [doing something], [lighting].'\n- Shot types: wide shot | medium shot | low-angle shot | aerial view\n- Character tags MUST appear in sentence 1 exactly as given above (with @Name[desc] format)\n- Environment described AFTER characters, in sentences 2\u20134\n- Atmosphere: premium illustrated storybook cover, vibrant color harmony, iconic cinematic mood\n- Last sentence: append the title instruction above\n- NO generic stock-photo descriptions. NO bland poses.\nReturn only the prompt text.",
+        "PROMPT_COVER_BEDTIME_SYSTEM": "You are a children's book cover art director. Write a single image generation prompt \u2014 3 to 4 sentences. Magical, warm, colourful, full of wonder. Return ONLY the prompt, no explanation.",
+        "PROMPT_COVER_BEDTIME_USER": "STORY EMOTION: {emotion}\nCOVER MOMENT: {moment}\n\nCHARACTER ANCHORS: {anchor_str}\n\nTITLE RULE: {title_instruction}\n\nART STYLE: {art_style_prompt}\n\nRULES:\n- Sentence 1: 'A [shot type] of [anchors], [doing something magical], [warm glowing light].'\n- Environment: enchanted, vibrant, filled with magical details kids love\n- Mood: wonder, excitement, warmth, safety \u2014 this is a BEDTIME book\n- Last sentence: the title instruction above\n- premium children's storybook cover illustration\nReturn only the prompt.",
+        "PROMPT_BACK_QUICK_SYSTEM": "You are a back-cover art director for premium illustrated storybooks. Write a scenic, atmospheric image generation prompt \u2014 2 to 3 sentences. NO text, NO title, NO words in the image. Characters optional but naturally integrated into the environment. Return ONLY the prompt.",
+        "PROMPT_BACK_QUICK_USER": "STORY EMOTION: {emotion}\nSTORY THEME: {theme}\nCHARACTER ANCHORS (if present): {anchor_str}\nART STYLE: {art_style_prompt}\n\nCreate an atmospheric, scenic back cover visual. Premium illustrated storybook back cover, vibrant color harmony, emotionally elevated. NO TEXT, NO WORDS, NO LETTERS, NO TITLE. Visual only.",
+        "PROMPT_BACK_BEDTIME_SYSTEM": "You are a children's book back-cover art director. Write a cozy, magical scene prompt \u2014 2\u20133 sentences. Characters optional but warmly integrated. NO text, NO words, NO title. Return ONLY the prompt.",
+        "PROMPT_BACK_BEDTIME_USER": "SCENE: {moment}\nCHARACTER ANCHORS: {anchor_str}\nART STYLE: {art_style_prompt}\n\nCozy magical bedtime scene, children's storybook back cover, warm glowing light, dreamy and safe. NO TEXT, NO WORDS, NO LETTERS, NO TITLE.",
+        "PROMPT_TITLE_OPTIONS_QUICK_SYSTEM": "You are a bestselling book-title creator. Generate exactly 6 unique, emotionally beautiful, and cinematic title candidates for the story. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_TITLE_OPTIONS_QUICK_USER": "STORY CONTEXT:\n{context_line}\n\nStory snippet (first 1200 chars):\n{story_text[:1200]}\n\nGenerate 6 unique, short, cinematic, emotionally resonant book titles (2 to 5 words each) for this story. Make sure the options cover a variety of emotional angles (some tender, some reflective, some poetic, some uplifting). JSON array of strings only.",
+        "PROMPT_TITLE_OPTIONS_BEDTIME_SYSTEM": "You are a world-class children's bedtime storybook title creator. Generate exactly 6 unique, magical, playful, adventurous, and cozy book titles. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_TITLE_OPTIONS_BEDTIME_USER": "Story idea: {story_prompt}\n\nGenerate 6 unique, magical, and wonder-filled bedtime book titles (2 to 6 words each) for this story idea. Ensure they vary in tone: some adventurous, some cozy, some magical, some funny or silly, and some dreamy. JSON array of strings only.",
+        "PROMPT_CHIPS_Q2_SYSTEM": "You generate emotionally resonant reason-chips for a personalised storybook app. Each chip is the reason someone wants to create this story \u2014 the emotional motivation behind it. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_CHIPS_Q2_USER": "Story recipient: '{q1}'. Reader will be {aud_label}.\nRelationship emotional context: {rel_note}.\n{occasion_line}\nGenerate 6 deeply specific emotional reasons someone would make this story for this person.\nRULES:\n- Each chip is 8-14 words, starting with 'I want to...' or 'I need to...' or 'I wish I had...'\n- Avoid generic phrases like 'express my love' or 'show I care'\n- Each chip should name a specific emotional need, unspoken truth, or relational wound/joy\n- Think: what would a real person actually be holding inside when they decide to make this?\n{occasion_rule}\n- At least 2 chips should feel slightly uncomfortable to say out loud \u2014 honest and raw\n- Make all 6 feel distinct from each other; no synonyms dressed differently\nJSON array only.",
+        "PROMPT_CHIPS_Q4_SYSTEM": "You generate emotional tone chips for a personalised storybook app. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown. JSON array only.",
+        "PROMPT_CHIPS_Q4_USER": "A person is making a storybook for {q1}{occasion_fragment}.\nTheir reason: \"{q2}\"\nThe reader is {aud_label}.\n\nSTEP 1 \u2014 internal reasoning (do NOT output this):\nWhat are the real emotional tensions alive inside someone who is '{q1}' and feels '{q2}'? Name the contradictions: what they fear, what they hope, what they can't say out loud.\n\nSTEP 2 \u2014 output 6 tone chips that name the exact emotional textures from STEP 1.\n\nFORMAT: each chip is 3-6 words. Pattern: [Adjective] and [adjective], or [Adjective], [specific nuance].\n\nHARD RULES:\n- Every chip must be impossible to reuse for a DIFFERENT recipient than '{q1}'\n- Every chip must be impossible to reuse for a DIFFERENT reason than '{q2}'\n- At least 2 chips must hold two emotions in tension at once (e.g. 'Proud but quietly terrified')\n- At least 1 chip must feel slightly uncomfortable \u2014 the feeling this person hasn't admitted yet\n- Forbidden words: heartwarming, uplifting, inspiring, warm, tender, hopeful, touching\n- All 6 must be emotionally distinct \u2014 if two chips could swap places, rewrite one\nJSON array only.",
+        "PROMPT_CHIPS_Q5_SYSTEM": "You generate real-life setting chips for a personalised storybook app. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown. JSON array only.",
+        "PROMPT_CHIPS_Q5_USER": "A person is making a storybook for: '{q1}' (reader is {aud_label}).\nTheir reason: \"{q2}\"\nEmotional tone: '{q4}'\n{occasion_line}\nSTEP 1 \u2014 internal reasoning only, do NOT output:\nThe reason '{q2}' combined with the tone '{q4}' points to specific real moments in this person's life with '{q1}'. Think: what scenes in their ACTUAL shared history hold BOTH this exact reason AND this exact tone together? Not generic spaces for the relationship type \u2014 the specific moments THIS reason and THIS tone create. Where were they physically? What was happening? What time, what light, what were they doing? Find 6 scenes that are each different in location AND activity AND emotional register \u2014 but ALL sit at the intersection of this reason + this tone + this relationship.\n\nSTEP 2 \u2014 output 6 chips from STEP 1.\n\nFORMAT: 6-11 words \u2014 [specific place] + [time or sensory detail] + [what is happening or the mood].\nRight level of specificity:\n  'Her kitchen at midnight, both of you not sleeping'\n  'A hospital corridor, your phone face-down on the seat'\n  'The rooftop you both went to when things got bad'\n\nHARD RULES:\n- Every chip must feel like it belongs ONLY to '{q1}' + '{q2}' + '{q4}' together \u2014 change any one of the three and the chip no longer fits\n- No two chips in the same space category (no two rooms, no two outdoor walks, no two vehicles)\n- Every chip must name a sensory detail: light, sound, smell, texture, or temperature\n- At least 1 in-transit or threshold space (car ride, doorway, train, corridor, stairwell)\n- At least 1 chip that feels surprising \u2014 an unlikely place that is emotionally undeniable\n- Zero generic chips: ban 'quiet evening at home', 'beach at sunset', 'coffee shop morning'\nJSON array only.",
+        "PROMPT_CHIPS_Q6_SYSTEM": "You generate personality quirk chips for a personalised storybook app. Each chip names a specific, vivid human trait that makes a character feel real and loved. Return ONLY a JSON array of exactly 12 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_CHIPS_Q6_USER": "Story is for: '{q1}'. Emotional reason: '{q2}'. Tone: '{q4}'.\n\nGenerate 12 personality quirk chips that feel specific to the kind of person who'd be in this story.\nRULES:\n- Each chip is 2-5 words \u2014 present-tense verb phrase (e.g. 'Always hums when nervous', 'Never leaves without hugging')\n- Mix different categories: physical habits, emotional tendencies, social quirks, funny flaws, endearing behaviours\n- At least 3 quirks should feel gently funny \u2014 the kind people bring up at birthday speeches\n- At least 3 quirks should feel deeply tender \u2014 the things you'd miss most if they were gone\n- At least 2 quirks should feel specific to the relationship context (e.g. for 'My child': childhood rituals, bedtime habits)\n- Avoid generic traits like 'kind', 'generous', 'hardworking' \u2014 show behaviours, not adjectives\n- Each quirk should be immediately recognisable \u2014 something real people actually do\n- Make all 12 feel distinct; no near-repeats\nJSON array only.",
+        "PROMPT_CHIPS_Q7_SYSTEM": "You generate inner journey chips for a personalised storybook app. Each chip names the emotional transformation the central character lives through. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_CHIPS_Q7_USER": "Story is for: '{q1}'. Reason: '{q2}'. Tone: '{q4}'. Setting: '{q5}'.\n{occasion_line}\nGenerate 6 inner journey chips \u2014 the emotional arc the character lives in this story.\nRULES:\n- Each chip is 5-9 words starting with 'They...' (e.g. 'They learn to trust their own voice')\n- The journey must feel earned by reason + tone + setting + occasion together\n- Each chip names a specific internal transformation, not a plot event\n- At least 2 involve releasing something (fear, guilt, distance, resentment, old identity)\n- At least 2 involve finding or reclaiming something (courage, identity, belonging, worth)\n- At least 1 feels quiet and internal \u2014 a soft shift, not a dramatic breakthrough\n- Generate fresh, varied chips each session \u2014 avoid the same journeys as last time\n- All 6 emotionally distinct \u2014 different internal stakes\nJSON array only.",
+        "PROMPT_CHIPS_Q8_SYSTEM": "You generate ending-feel chips for a personalised storybook app. Each chip names the exact emotional state the reader is left in when the last page turns. Return ONLY a JSON array of exactly 6 strings. No preamble, no markdown, no explanation. JSON array only.",
+        "PROMPT_CHIPS_Q8_USER": "Story is for: '{q1}'. Reason: '{q2}'. Tone: '{q4}'. Inner journey: '{q7}'.\n{occasion_line}\nGenerate 6 ending-feel chips \u2014 what the reader feels when the story closes.\nRULES:\n- Each chip is 4-8 words describing a specific felt emotional state\n- Feelings must emerge naturally from the journey \u2014 the honest consequence of the arc\n- At least 1 bittersweet \u2014 real endings are rarely pure joy or pure sadness\n- At least 1 quietly revelatory \u2014 a soft 'oh', not a loud 'wow'\n- At least 1 feels like permission \u2014 to love, to grieve, to let go, to begin again\n- Avoid greeting-card phrases \u2014 reach for felt specificity the reader didn't know they needed\n- Each session produce DIFFERENT endings \u2014 vary the emotional flavour widely\n- All 6 distinct; each a different flavour of resolution\nJSON array only.",
+        "PROMPT_EDIT_IMAGE_LAYOUT": "HORIZONTAL LANDSCAPE ORIENTATION ONLY. Wide 16:9 aspect ratio. Image width must be significantly greater than height. DO NOT generate a portrait or vertical image. This is a wide landscape storybook page with TWO zones side by side. ZONE A occupies approximately the LEFT 75\u201378 PERCENT of the total image width. It contains the full cinematic storybook illustration \u2014 vivid, immersive, edge-to-edge art. Preserve the person's face, identity and likeness exactly as in the reference photo. Illustrate this scene: {scene_clean}. Art style: {art_style_prompt}, rich vibrant colours, highly detailed painterly art, atmospheric depth, magical fairytale aesthetics. The character from the reference photo appears naturally in the scene, wearing the exact clothing and expression described. Position all characters clearly within Zone A only. Do not allow any body parts, props, smoke, light rays, hair, objects, environment details or decorative elements to extend into Zone B. At the RIGHT edge of Zone A, the illustration colours softly bleed and dissolve into warm cream-ivory \u2014 like wet watercolour paint feathering into dry parchment paper. The dissolve must be gradual, organic, irregular and painterly. ABSOLUTELY NO visible separator line. NO vertical edge. NO split-screen effect. NO page fold. NO crease. NO shadow divider. NO border. NO frame. NO hard transition. NO geometric division. The watercolor fade must naturally disappear into parchment texture. Reserve an INVISIBLE SAFE BUFFER between image and text occupying approximately 5\u20138 percent of total image width. This safe area contains ONLY cream parchment texture and watercolor fade. No illustration content may enter this buffer. ZONE B occupies approximately the RIGHT 22\u201325 PERCENT of total image width. Zone B is a warm ivory cream aged parchment panel \u2014 like vintage handmade storybook paper. Subtle parchment grain texture. Soft tonal variation. Slightly darker feathered edges. No characters. No environment. No sky. No illustration fragments. No decorative scene elements. Zone B exists purely for reading comfort. Inside Zone B, render elegant hand-painted storybook typography. Typography MUST remain completely inside the parchment region. Maintain generous internal margins on all sides (minimum 10 percent padding inside Zone B). Never allow title, ornament, story text or page number to overlap illustration. Text must wrap naturally. Keep comfortable line spacing. Preserve clear readability. If text becomes long, reduce font size slightly instead of extending outside parchment. Never compress text horizontally. At the top of Zone B write the title: \"{title}\" in large flowing copperplate calligraphy \u2014 expressive thin-and-thick strokes, fairytale-book styling, hand-inked with warm sepia ink. Leave generous whitespace below title. Below the title add a delicate ornamental flourish divider. Then write the story text: \"{body_formatted}\" in graceful handwritten italic serif calligraphy. Natural paragraph spacing. Balanced visual rhythm. All lettering must appear physically painted onto parchment. Warm sepia ink only. NEVER digital fonts. NEVER printed text. NEVER UI text. Composition priority order: 1. Text readability. 2. Seamless watercolor transition. 3. Illustration richness. If layout becomes crowded, reduce illustration area before moving text. DO NOT draw an open book. DO NOT draw a book spine. DO NOT draw page borders. DO NOT draw screenshot framing. The two zones must feel like one continuous watercolor painting with elegant editorial layout and absolutely no visible partition."
+    }
+}

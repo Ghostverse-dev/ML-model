@@ -1,0 +1,39 @@
+fastapi
+uvicorn[standard]
+
+pydantic
+pydantic-core
+
+openai
+
+requests
+httpx
+
+Pillow
+qrcode
+
+python-dotenv
+
+# For JSON/YAML helpers (LLM parsing)
+orjson
+PyYAML
+
+# Optional but recommended for stability in hashing and utils
+python-multipart
+fastapi-utilities
+async-lru
+
+# pdfplumber dependencies (important on Windows)
+pdfminer.six
+Pillow
+python-docx
+pdfplumber
+boto3
+pymongo
+motor
+jinja2
+
+rembg
+rembg[cpu]
+runpod
+

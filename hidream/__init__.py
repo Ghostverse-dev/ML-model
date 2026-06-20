@@ -1,0 +1,3 @@
+"""
+hidream package init
+"""
